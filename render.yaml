@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: highblood-tech-solutions
+    runtime: static
+    rootDir: Documents/projects/Highblood Tech Soln
+    buildCommand: "echo Static site ready"
+    staticPublishPath: .
