@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: highblood-tech-solutions
-    runtime: static
-    rootDir: github.com/highblood-tech/HighBlood-Tech-web
-    buildCommand: "echo Static site ready"
-    staticPublishPath: .
